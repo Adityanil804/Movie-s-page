@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "title": "Inception",
+    "year": 2010,
+    "genre": ["Sci-Fi", "Thriller"],
+    "rating": 8.8,
+    "poster": "https://image.tmdb.org/t/p/w500/edv5CZvWj09upOsy2Y6IwDhK8bt.jpg",
+    "overview": "A thief steals information by infiltrating dreams."
+  },
+  {
+    "id": 2,
+    "title": "Interstellar",
+    "year": 2014,
+    "genre": ["Sci-Fi", "Drama"],
+    "rating": 8.6,
+    "poster": "https://image.tmdb.org/t/p/w500//rAiYTfKGqDCRIIqo664sY9XZIvQ.jpg",
+    "overview": "Explorers travel through a wormhole in space."
+  },
+  {
+    "id": 3,
+    "title": "The Dark Knight",
+    "year": 2008,
+    "genre": ["Action", "Crime"],
+    "rating": 9.0,
+    "poster": "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+    "overview": "Batman faces the Joker, a criminal mastermind."
+  },
+  {
+    "id": 4,
+    "title": "Avatar",
+    "year": 2009,
+    "genre": ["Sci-Fi", "Adventure"],
+    "rating": 7.8,
+    "poster": "https://image.tmdb.org/t/p/w500/kyeqWdyUXW608qlYkRqosgbbJyK.jpg",
+    "overview": "A marine joins a mission on the alien world Pandora."
+  },
+  {
+    "id": 5,
+    "title": "Titanic",
+    "year": 1997,
+    "genre": ["Romance", "Drama"],
+    "rating": 7.8,
+    "poster": "https://image.tmdb.org/t/p/w500/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg",
+    "overview": "A tragic love story aboard the Titanic."
+  },
+  {
+    "id": 6,
+    "title": "Avengers: Endgame",
+    "year": 2019,
+    "genre": ["Action", "Sci-Fi"],
+    "rating": 8.4,
+    "poster": "https://image.tmdb.org/t/p/w500/or06FN3Dka5tukK1e9sl16pB3iy.jpg",
+    "overview": "The Avengers fight to reverse Thanos' actions."
+  },
+  {
+    "id": 7,
+    "title": "Joker",
+    "year": 2019,
+    "genre": ["Crime", "Drama"],
+    "rating": 8.4,
+    "poster": "https://image.tmdb.org/t/p/w500/udDclJoHjfjb8Ekgsd4FDteOkCU.jpg",
+    "overview": "A mentally troubled comedian becomes the Joker."
+  },
+  {
+    "id": 8,
+    "title": "The Matrix",
+    "year": 1999,
+    "genre": ["Sci-Fi", "Action"],
+    "rating": 8.7,
+    "poster": "https://image.tmdb.org/t/p/w500/dXNAPwY7VrqMAo51EKhhCJfaGb5.jpg",
+    "overview": "A hacker discovers the truth about his reality."
+  },
+  {
+    "id": 9,
+    "title": "Gladiator",
+    "year": 2000,
+    "genre": ["Action", "Drama"],
+    "rating": 8.5,
+    "poster": "https://image.tmdb.org/t/p/w500/ty8TGRuvJLPUmAR1H1nRIsgwvim.jpg",
+    "overview": "A former Roman general seeks revenge."
+  },
+  {
+    "id": 10,
+    "title": "Frozen",
+    "year": 2013,
+    "genre": ["Animation", "Family"],
+    "rating": 7.4,
+    "poster": "https://image.tmdb.org/t/p/w500/mmG9qDr06o7c0NVgJj09pLuN6JY.jpg",
+    "overview": "Two sisters must break a magical curse."
+  }
+]
